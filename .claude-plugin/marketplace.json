@@ -1,0 +1,12 @@
+{
+  "name": "maxwell-handler-claude-skills",
+  "description": "Max's Claude skills",
+  "owner": { "name": "Max Handler" },
+  "plugins": [
+    {
+        "name": "project-kickoff",
+        "source": "./plugins/project-kickoff",
+        "description": "Sets up a new project: a right-sized starter doc set (PRD, ROADMAP, CLAUDE.md, optional DESIGN, DATA-MODEL, DEPLOY, RATIONALE), repo scaffolding, GitHub setup, `.claude/settings.json` and slash commands (`/start`, `/merged`, `/promote`, `/new-issue`, `/audit-docs`, `/commands`, `/batch-issues`)"
+    }
+  ]
+}

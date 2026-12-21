@@ -1,0 +1,7 @@
+# project-kickoff
+
+Sets up a new project: a right-sized starter doc set (PRD, ROADMAP, CLAUDE.md, optional DESIGN, DATA-MODEL, DEPLOY, RATIONALE), repo scaffolding, GitHub setup, `.claude/settings.json` and slash commands (`/start`, `/merged`, `/promote`, `/new-issue`, `/audit-docs`, `/commands`, `/batch-issues`).
+
+- Plain-language explanation: [OVERVIEW.md](skills/project-kickoff/OVERVIEW.md)
+- What changed: [CHANGELOG.md](skills/project-kickoff/CHANGELOG.md)
+- Install and update instructions: TBD

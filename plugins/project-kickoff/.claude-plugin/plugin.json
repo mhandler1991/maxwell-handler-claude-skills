@@ -1,0 +1,10 @@
+{
+  "name": "project-kickoff",
+  "description": "Generates a right-sized starter doc set (PRD, ROADMAP, CLAUDE.md, and more), repo scaffolding, GitHub setup and slash commands for a new project.",
+  "author": {
+    "name": "Maxwell Handler",
+    "url": "https://github.com/mhandler1991"
+  },
+  "license": "MIT",
+  "keywords": ["project-setup", "prd", "roadmap", "github", "scaffolding"]
+}

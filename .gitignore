@@ -1,0 +1,15 @@
+# macOS Finder files
+.DS_Store
+._*
+
+# Editor settings
+.vscode/
+.idea/
+*.swp
+
+# Your personal Claude Code settings (not for sharing)
+.claude/settings.local.json
+
+# Secrets, just in case
+.env
+.env.*
